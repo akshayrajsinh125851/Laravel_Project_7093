@@ -1,0 +1,1 @@
+    Route::get('/account', [AccountController::class, 'dashboard'])-;

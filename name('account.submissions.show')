@@ -1,0 +1,1 @@
+    Route::get('/account/submissions/{submission}', [AccountController::class, 'showSubmission'])-;

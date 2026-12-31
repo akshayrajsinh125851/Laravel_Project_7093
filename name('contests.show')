@@ -1,0 +1,1 @@
+Route::get('/contests/{contest}', [SiteController::class, 'contest'])-;
